@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+
+## [50.5.0] - 2026-12-29
+
 ### Changed
 
 - Updated @stylistic/eslint-plugin to 6.1.2
